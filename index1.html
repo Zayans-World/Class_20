@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Scope of Variables</title>
+</head>
+<body>
+    <p>A function can access Variables defined inside the function:</p>
+    <button type="button" onclick="MyFunction()">Click Me!</button>
+    <p id="demo">Hey</p>
+    <p id="demo1">Demo</p>
+    <p id="demo2">Hello</p>
+
+    <script>
+        var b = 5;
+        document.getElementById("demo1").innerHTML = b+"I am Outside";
+        function MyFunction() {
+            var a = 4;
+            document.getElementById("demo2").innerHTML=b*a;
+        }
+        document.getElementById("demo"),innerHTML = a;
+    </script>
+</body>
+</html>

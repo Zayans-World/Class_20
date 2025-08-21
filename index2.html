@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Return</title>
+</head>
+<body>
+    <p>setting a defult value to a function parameter.</p>
+    <p id="demo">  </p>
+    <script>
+         function myfunction(x,y)
+        {
+            if (y== undefined) {
+                y = 2
+            }
+            return x*y
+        }
+        document.getElementById("demo").innerHTML = myfunction(5);
+    </script>
+</body>
+</html>
